@@ -1,5 +1,7 @@
 # Choro Pad — Xiaomi Pad 6S Pro Triple Boot
 
+![Choro Pad Boot Menu V0.8.2](assets/boot-menu-v0.8.2.png)
+
 HyperOS / Windows 11 / macOS 27.3 triple boot for Xiaomi Pad 6S Pro 12.4 (sheng, 12GB/512GB).
 
 ## Status
@@ -55,5 +57,3 @@ UniXNU公式: https://github.com/UniXNU 、 https://unixnu.com/
 ## 注意
 実験的な改造です。保証外・自己責任で、事前にバックアップしてください。
 配布物と手順書は、整理と確認が終わってから公開します。
-
-![Choro Pad Boot Menu V0.8.2](assets/boot-menu-v0.8.2.png)
