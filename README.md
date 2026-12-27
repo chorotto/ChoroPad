@@ -56,4 +56,4 @@ UniXNU公式: https://github.com/UniXNU 、 https://unixnu.com/
 実験的な改造です。保証外・自己責任で、事前にバックアップしてください。
 配布物と手順書は、整理と確認が終わってから公開します。
 
-![Choro Pad Boot Menu V0.8.0](assets/boot-menu-v0.8.0.png)
+![Choro Pad Boot Menu V0.8.2](assets/boot-menu-v0.8.2.png)
