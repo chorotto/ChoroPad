@@ -18,19 +18,19 @@ Not yet a turnkey installer. Code cleanup and stability checks are in progress t
 - HyperOS 144GiB / Windows 144GiB / macOS 144GiB / ESP 1GiB / shared exFAT 32GiB
 - GPT expanded from 32 to 128 entries
 
-## Credits / sources
-- udecap: Xiaomi Pad 6S Pro (sheng) UEFI / DSDT work
-- DuoWoA / woa-msmnile: Windows on ARM boot menu / on-device switching ideas
-- MacPad: macOS on ARM64 tablet devices
-- UniXNU: macOS boot
+## Credits / upstream
+Built on UniXNU, the Project Aloha / Windows-on-ARM ecosystem (woa-msmnile / DuoWoA), and the sheng UEFI work. Thanks to all upstream authors.
+Official UniXNU: https://unixnu.com
 
-Thanks to the above projects. Choro Pad is a personal hobby build that puts them together on one device.
+## Disclaimer
+Experimental, personal build. Not affiliated with Xiaomi, Microsoft, or Apple.
+Releases will be published here when ready.
 
 ---
 
 # Choro Pad — Xiaomi Pad 6S Pro トリプルブート
 
-Xiaomi Pad 6S Pro 12.4（sheng、12GB/512GB）で HyperOS / Windows 11 / macOS 27.3 のトリプルブート。
+Xiaomi Pad 6S Pro 12.4（sheng / 12GB・512GB）で HyperOS / Windows 11 / macOS 27.3 を切り替えるトリプルブート構成。
 
 ## 状態
 V0.8.2 — トリプルブートと端末単体での往復が動作しています。ブートメニュー背景はネイティブ3048x2032（ファームウェア容量に収めるため256色パレット化）になり、A/B両スロットの起動ロゴ画面にChoro Labロゴを表示します。
@@ -45,13 +45,18 @@ V0.8.2 — トリプルブートと端末単体での往復が動作していま
 - A/B両スロットのUEFI起動ロゴ画面にChoro Labロゴ
 
 ## 容量配分
-- HyperOS 144GiB / Windows 144GiB / macOS 144GiB / ESP 1GiB / 共用 exFAT 32GiB
-- GPT を 32 → 128 エントリに拡張
+- HyperOS 144GiB / Windows 144GiB / macOS 144GiB / ESP 1GiB / 共有exFAT 32GiB
+- GPTは32枠から128枠へ拡張済み
 
-## 謝辞 / 参照
-- udecap: Xiaomi Pad 6S Pro (sheng) の UEFI / DSDT
-- DuoWoA / woa-msmnile: Windows on ARM のブートメニュー / 端末単体切替の考え方
-- MacPad: ARM64 タブレットでの macOS
-- UniXNU: macOS ブート
+## クレジット / 上流
+UniXNU、Project Aloha / Windows-on-ARM 系（woa-msmnile / DuoWoA）、sheng向けUEFIの成果の上に成り立っています。上流の作者の皆さんに感謝します。
+UniXNU公式: https://unixnu.com
 
-上記プロジェクトに感謝します。Choro Pad はそれらを1台にまとめた個人の趣味ビルドです。
+## 注意
+実験的な個人ビルドです。Xiaomi / Microsoft / Apple とは無関係です。
+配布物は準備ができ次第ここで公開します。
+
+
+
+
+![Choro Pad boot menu](https://github.com/user-attachments/assets/4b3bde36-3f2a-4c0e-86a8-5c9d21a3f0b1)
