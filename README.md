@@ -19,18 +19,18 @@ Not yet a turnkey installer. Code cleanup and stability checks are in progress t
 - GPT expanded from 32 to 128 entries
 
 ## Credits / upstream
-Built on UniXNU, the Project Aloha / Windows-on-ARM ecosystem (woa-msmnile / DuoWoA), and the sheng UEFI work. Thanks to all upstream authors.
-Official UniXNU: https://unixnu.com
+Built on UniXNU, UniXNU-sheng, SharkyWoA, Mu-Silicium and related projects.
+Official UniXNU sources: https://github.com/UniXNU and https://unixnu.com/
 
 ## Disclaimer
-Experimental, personal build. Not affiliated with Xiaomi, Microsoft, or Apple.
-Releases will be published here when ready.
+Experimental modification. Warranty void, at your own risk. Back up first.
+Release assets and a step-by-step guide will be published after cleanup and verification.
 
 ---
 
 # Choro Pad — Xiaomi Pad 6S Pro トリプルブート
 
-Xiaomi Pad 6S Pro 12.4（sheng / 12GB・512GB）で HyperOS / Windows 11 / macOS 27.3 を切り替えるトリプルブート構成。
+Xiaomi Pad 6S Pro 12.4（sheng、12GB/512GB）で、HyperOS / Windows 11 / macOS 27.3 をネイティブ起動するトリプルブートです。
 
 ## 状態
 V0.8.2 — トリプルブートと端末単体での往復が動作しています。ブートメニュー背景はネイティブ3048x2032（ファームウェア容量に収めるため256色パレット化）になり、A/B両スロットの起動ロゴ画面にChoro Labロゴを表示します。
@@ -46,17 +46,14 @@ V0.8.2 — トリプルブートと端末単体での往復が動作していま
 
 ## 容量配分
 - HyperOS 144GiB / Windows 144GiB / macOS 144GiB / ESP 1GiB / 共有exFAT 32GiB
-- GPTは32枠から128枠へ拡張済み
+- GPTは32枠から128枠へ拡張
 
 ## クレジット / 上流
-UniXNU、Project Aloha / Windows-on-ARM 系（woa-msmnile / DuoWoA）、sheng向けUEFIの成果の上に成り立っています。上流の作者の皆さんに感謝します。
-UniXNU公式: https://unixnu.com
+UniXNU、UniXNU-sheng、SharkyWoA、Mu-Silicium等の既存プロジェクトの基盤を利用しています。
+UniXNU公式: https://github.com/UniXNU 、 https://unixnu.com/
 
 ## 注意
-実験的な個人ビルドです。Xiaomi / Microsoft / Apple とは無関係です。
-配布物は準備ができ次第ここで公開します。
+実験的な改造です。保証外・自己責任で、事前にバックアップしてください。
+配布物と手順書は、整理と確認が終わってから公開します。
 
-
-
-
-![Choro Pad boot menu](https://github.com/user-attachments/assets/4b3bde36-3f2a-4c0e-86a8-5c9d21a3f0b1)
+![Choro Pad Boot Menu V0.8.0](assets/boot-menu-v0.8.0.png)
