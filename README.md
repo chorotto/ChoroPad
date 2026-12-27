@@ -11,7 +11,8 @@ Not yet a turnkey installer. Code cleanup and stability checks are in progress t
 ## What works
 - Power-on boot menu: HyperOS / Windows 11 / macOS / Fastboot
 - Countdown only on the top item; volume keys stop it
-- macOS (UniXNU) menu can return to the ChoroPad Boot Menu on-device, no PC needed
+- The boot area is split into slot A/B: slot A is the ChoroPad Boot Menu and boots HyperOS / Windows, while slot B boots macOS via UniXNU
+- Choosing macOS switches slot A -> B and reboots; choosing ChoroPad Boot Menu in the UniXNU menu switches slot B -> A and reboots. This used to need a PC fastboot command, but now the tablet menus alone are enough
 - Slot A/B switching via GPT attributes + UFS bBootLunEn, cold reset
 - Native-resolution boot menu background (3048x2032, 256-color palette)
 - Choro Lab boot logo on both slot A and slot B UEFI paths
@@ -41,7 +42,8 @@ V0.8.2 — トリプルブートと端末単体での往復が動作していま
 ## 動くもの
 - 電源オンでブートメニュー: HyperOS / Windows 11 / macOS / Fastboot
 - カウントダウンは最上段のみ、音量ボタンで停止
-- macOS（UniXNU）メニューからChoroPad Boot Menuへ端末単体で復帰可能（PC不要）
+- 起動領域はスロットA/Bに分かれています。スロットAはChoroPad Boot MenuでHyperOS / Windowsを起動し、スロットBはUniXNU経由でmacOSを起動します
+- macOSを選ぶとスロットA→Bに切り替えて再起動し、UniXNUメニューでChoroPad Boot Menuを選ぶとスロットB→Aに切り替えて再起動します。以前はPCからのfastbootコマンドが必要でしたが、今はタブレットのメニュー操作だけで完結します
 - GPT属性＋UFS bBootLunEnによるスロットA/B切替、cold reset
 - ネイティブ解像度のブートメニュー背景（3048x2032、256色パレット）
 - A/B両スロットのUEFI起動ロゴ画面にChoro Labロゴ
